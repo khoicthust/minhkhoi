@@ -1,0 +1,7 @@
+.DS_Store
+design/
+apps-script/
+assets/js/
+assets/img/flowers/f19.png
+assets/img/cover/*
+!assets/img/cover/kids-collage.jpg
