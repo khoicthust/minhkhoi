@@ -79,6 +79,7 @@ section+section{border-top:1px solid rgba(220,202,168,.35)}
 .letter{font-family:var(--corm);font-size:18px;line-height:1.55;color:var(--ink);max-width:340px}
 .letter p{margin:0 0 11px}
 .letter .who{font-weight:700;font-size:20px}
+.letter .bd{font-weight:700}
 .letter .thanks{font-style:italic;color:var(--rose-deep);font-weight:500}
 .sign{margin-top:8px;font-family:var(--corm);font-style:italic;font-size:15px;color:var(--ink-soft)}
 .sign .nm{display:block;font-family:var(--cookie);font-style:normal;font-size:38px;color:var(--rose-deep);line-height:1.15;margin-top:2px}
@@ -125,6 +126,8 @@ form{width:100%;max-width:370px;margin-top:14px;padding:18px 16px 20px;border:1p
 .f{margin-bottom:14px}
 .f>label,.f .lb{display:block;font-family:var(--sans);font-weight:600;font-size:13px;color:var(--ink);margin-bottom:6px}
 .f .req{color:var(--rose-deep)}
+.bus{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:9px 12px;border-radius:12px;background:#FBEFEC;border:1px dashed #E8BDB8;color:var(--rose-deep);font-family:var(--sans);font-size:13px;line-height:1.4}
+.bus svg{flex:none}.bus span{color:var(--ink)}.bus b{color:var(--date);font-size:15px}
 .f .opt{font-weight:400;color:var(--ink-soft)}
 .in{width:100%;font:500 16px var(--sans);color:var(--ink);padding:10px 12px;border:1px solid #E6D9C6;border-radius:12px;background:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
 .in:focus{border-color:var(--rose-deep);box-shadow:0 0 0 3px rgba(201,118,122,.14)}
@@ -153,7 +156,9 @@ textarea.in{resize:none;height:90px;line-height:1.5}
 .send-err{display:none;margin-top:10px;font-size:13px;color:#C0504D;text-align:center}
 .done,.closed{display:none;width:100%;max-width:370px;margin-top:14px;padding:26px 18px;border:1px solid var(--gold-soft);border-radius:18px;background:rgba(255,252,248,.94);position:relative;z-index:3}
 .done .big,.closed .big{font-family:var(--script);font-size:30px;color:var(--rose-deep);line-height:1.15}
+.done .big{font-family:var(--corm);font-style:italic;font-weight:600;font-size:23px;letter-spacing:.01em;line-height:1.3}
 .done p,.closed p{font-family:var(--corm);font-size:17px;line-height:1.5;margin:8px 0 0}
+.done p b{font-weight:700;color:var(--ink)}
 #rsvp.sent form,#rsvp.off form{display:none}
 #rsvp.sent .done{display:block}
 #rsvp.off .closed{display:block}
@@ -261,9 +266,9 @@ textarea.in{resize:none;height:90px;line-height:1.5}
     <div class="rule"><i></i><b></b><i></i></div>
     <div class="letter">
       <p class="who">Anh / Chị / các Bạn / các Em</p>
-      <p>Đến chung vui và chia sẻ niềm hạnh phúc cùng gia đình Chúng&nbsp;em trong ngày trọng đại này.</p>
-      <p>Sự hiện diện của mọi người sẽ là niềm vui, là món quà ý nghĩa góp phần cho ngày hạnh phúc của Chúng&nbsp;em thêm trọn vẹn.</p>
-      <p>Chúng&nbsp;em rất mong được tiếp đón, chia sẻ những khoảnh khắc đáng nhớ và đón nhận thật nhiều yêu thương cùng những lời chúc phúc từ mọi người.</p>
+      <p class="bd">Đến chung vui và chia sẻ niềm hạnh phúc cùng gia đình Chúng&nbsp;em trong ngày trọng đại này.</p>
+      <p class="bd">Sự hiện diện của mọi người sẽ là niềm vui, là món quà ý nghĩa góp phần cho ngày hạnh phúc của Chúng&nbsp;em thêm trọn vẹn.</p>
+      <p class="bd">Chúng&nbsp;em rất mong được tiếp đón, chia sẻ những khoảnh khắc đáng nhớ và đón nhận thật nhiều yêu thương cùng những lời chúc phúc từ mọi người.</p>
       <p class="thanks">Chúng&nbsp;em vô cùng trân quý và cảm ơn!</p>
     </div>
     <div class="sign">Thân mến,<span class="nm">Cao Khôi<span>&amp;</span>Phạm Minh</span></div>
@@ -348,6 +353,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
         </div>
         <div class="f" data-f="pickup">
           <span class="lb">Bạn chọn điểm đón nào? <span class="req">*</span></span>
+          <div class="bus"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Xe đón khởi hành lúc <b>7:00</b> sáng Chủ nhật, 03/01/2027</span></div>
           <div class="chips col pick">
             <label class="chip"><input type="radio" name="pickup" value="Số 6 Quang Trung, Cửa Nam"><span><b>Điểm 1 · Số 6 Quang Trung</b><small>Cửa Nam</small></span></label>
             <label class="chip"><input type="radio" name="pickup" value="Số 103 Võ Chí Công"><span><b>Điểm 2 · Số 103 Võ Chí Công</b></span></label>
@@ -363,7 +369,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
       <div class="send-err">Chưa gửi được, bạn kiểm tra mạng rồi thử lại giúp Em nhé.</div>
     </form>
 
-    <div class="done"><div class="big">Cảm ơn bạn!</div><p id="done-msg"></p></div>
+    <div class="done"><div class="big">Cảm ơn Anh/Chị/Bạn/Em!</div><p id="done-msg"></p></div>
     <div class="closed"><div class="big">Cảm ơn mọi người!</div><p>Lễ cưới đã diễn ra, phần xác nhận tham dự xin phép được đóng lại. Cảm ơn tất cả tình cảm và lời chúc mọi người đã dành cho Minh &amp; Khôi.</p></div>
     <img class="cluster" src="assets/img/flowers/f14-cluster.png" alt="">
   </section>
@@ -598,9 +604,11 @@ function swipe(el,go,onTap){var x0=null,y0;
       attend:val('attend'), phone:yes?phone:'', pickup:yes?val('pickup'):'', wish:E.wish.value.trim()
     };
     function finish(){
-      document.getElementById('done-msg').textContent= yes
-        ? 'Em đã nhận được xác nhận của '+data.name+'. Hẹn gặp bạn tại điểm đón '+data.pickup+' và trong ngày vui của chúng mình nhé!'
-        : 'Tiếc quá vì '+data.name+' không đến được. Cảm ơn bạn rất nhiều vì lời chúc và tình cảm dành cho chúng mình!';
+      var msg=document.getElementById('done-msg'); msg.textContent='';
+      function t(x){msg.appendChild(document.createTextNode(x))}
+      function b(x){var e=document.createElement('b');e.textContent=x;msg.appendChild(e)}
+      if(yes){t('Em đã nhận được xác nhận của ');b(data.name);t('. Xe sẽ đón lúc 7:00 sáng 03/01/2027 tại ');b(data.pickup);t('. Hẹn gặp Anh/Chị/Bạn/Em trong ngày vui của Chúng em nhé ạ!')}
+      else{t('Tiếc quá vì ');b(data.name);t(' không đến được. Cảm ơn bạn rất nhiều vì lời chúc và tình cảm dành cho chúng mình!')}
       sec.classList.add('sent'); sec.scrollIntoView({behavior:'smooth'});
     }
     if(!SHEET_URL){errBox.textContent='Form đang được chuẩn bị, bạn quay lại sau ít phút giúp Em nhé.';errBox.style.display='block';return}
