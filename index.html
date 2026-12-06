@@ -607,8 +607,8 @@ function swipe(el,go,onTap){var x0=null,y0;
       var msg=document.getElementById('done-msg'); msg.textContent='';
       function t(x){msg.appendChild(document.createTextNode(x))}
       function b(x){var e=document.createElement('b');e.textContent=x;msg.appendChild(e)}
-      if(yes){t('Em đã nhận được xác nhận của ');b(data.name);t('. Xe sẽ đón lúc 7:00 sáng 03/01/2027 tại ');b(data.pickup);t('. Hẹn gặp Anh/Chị/Bạn/Em trong ngày vui của Chúng em nhé ạ!')}
-      else{t('Tiếc quá vì ');b(data.name);t(' không đến được. Cảm ơn bạn rất nhiều vì lời chúc và tình cảm dành cho Chúng em!')}
+      if(yes){t('Em đã nhận được xác nhận của ');b(data.name);t('. Xe sẽ đón lúc 7:00 sáng 03/01/2027 tại ');b(data.pickup);t('. Hẹn gặp Anh/Chị/Bạn/Em trong ngày vui của Vợ Chồng em nhé ạ!')}
+      else{t('Tiếc quá vì ');b(data.name);t(' không đến được. Cảm ơn bạn rất nhiều vì lời chúc và tình cảm dành cho Vợ Chồng em!')}
       sec.classList.add('sent'); sec.scrollIntoView({behavior:'smooth'});
     }
     if(!SHEET_URL){errBox.textContent='Form đang được chuẩn bị, bạn quay lại sau ít phút giúp Em nhé.';errBox.style.display='block';return}
