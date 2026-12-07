@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Phạm Minh &amp; Cao Khôi · 03.01.2027</title>
-<meta name="description" content="Trân trọng kính mời bạn đến dự lễ thành hôn của Phạm Vũ Đăng Minh &amp; Cao Thị Khôi, Chủ Nhật 03.01.2027.">
+<meta name="description" content="Trân trọng kính mời Anh/Chị/Bạn/Em đến dự Tiệc mừng Lễ thành hôn của Phạm Vũ Đăng Minh &amp; Cao Thị Khôi, Chủ nhật 03.01.2027.">
 <meta property="og:title" content="Phạm Minh &amp; Cao Khôi · 03.01.2027">
-<meta property="og:description" content="Trân trọng kính mời bạn đến chung vui cùng gia đình chúng em.">
-<meta property="og:image" content="assets/img/cover/kids-collage.jpg">
+<meta property="og:description" content="Trân trọng kính mời Anh/Chị/Bạn/Em đến dự Tiệc mừng Lễ thành hôn của Phạm Vũ Đăng Minh &amp; Cao Thị Khôi, Chủ nhật 03.01.2027.">
+<meta property="og:image" content="https://khoicthust.github.io/minhkhoi/assets/img/cover/kids-collage.jpg">
+<meta property="og:url" content="https://khoicthust.github.io/minhkhoi/">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#FFFCF8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -184,6 +186,25 @@ textarea.in{resize:none;height:90px;line-height:1.5}
 .tabs button.on{background:var(--rose-deep);color:#fff}
 .gcard{width:100%;max-width:360px;margin-top:14px;padding:16px 16px 14px;border:1px solid var(--gold-soft);border-radius:20px;background:rgba(255,252,248,.95);position:relative;z-index:3}
 .gcard[hidden]{display:none}
+.gbox{position:relative;width:220px;margin:6px auto 0;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none}
+.gbox svg{display:block;width:100%;overflow:visible}
+.gbox .gb-body,.gbox .gb-lid{transform-box:fill-box;transform-origin:50% 100%}
+.gbox:not(.open) svg{animation:gbHop 2.6s ease-in-out infinite}
+.gbox:not(.open) .gb-lid{animation:gbLid 2.6s ease-in-out infinite}
+.gbox .spk{animation:gbTw 1.8s ease-in-out infinite alternate}
+@keyframes gbHop{0%,60%,100%{transform:translateY(0) rotate(0)}68%{transform:translateY(-6px) rotate(-3deg)}76%{transform:translateY(0) rotate(2deg)}84%{transform:translateY(-3px) rotate(-1deg)}}
+@keyframes gbLid{0%,60%,100%{transform:translateY(0)}68%{transform:translateY(-7px)}76%{transform:translateY(0)}}
+@keyframes gbTw{from{opacity:.35}to{opacity:1}}
+.gbox.open .gb-lid{transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .5s .35s;transform:translate(44px,-46px) rotate(22deg);opacity:0}
+.gbox.open .gb-body{transition:transform .5s .25s,opacity .45s .4s;transform:scale(.85);opacity:0}
+.gbox.open .gb-hint{opacity:0}
+.gb-hint{margin-top:6px;font-family:var(--corm);font-style:italic;font-size:17px;color:var(--rose-deep);transition:opacity .3s;animation:gbTw 1.2s ease-in-out infinite alternate}
+.gbox.gone{display:none}
+.gb-heart{position:absolute;left:50%;top:48%;color:var(--rose-deep);font-size:16px;pointer-events:none;animation:gbBurst 1s ease-out forwards}
+@keyframes gbBurst{from{transform:translate(-50%,-50%) scale(.4);opacity:1}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.1);opacity:0}}
+.gift-in{display:none;width:100%}
+.gift-in.on{display:block;animation:gbIn .6s ease-out both}
+@keyframes gbIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 .qr{display:block;width:196px;margin:0 auto;border-radius:14px;box-shadow:0 6px 16px rgba(74,63,58,.12)}
 .gcard .who{margin-top:10px;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:.32em;color:var(--gold)}
 .gcard .nm{font-family:var(--cookie);font-size:30px;line-height:1.15;color:var(--rose-deep)}
@@ -271,7 +292,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
       <p class="bd">Vợ Chồng&nbsp;em rất mong được tiếp đón, chia sẻ những khoảnh khắc đáng nhớ và đón nhận thật nhiều yêu thương cùng những lời chúc phúc từ mọi người.</p>
       <p class="thanks">Vợ Chồng&nbsp;em vô cùng trân quý và cảm ơn!</p>
     </div>
-    <div class="sign">Thân mến,<span class="nm">Cao Khôi<span>&amp;</span>Phạm Minh</span></div>
+    <div class="sign">Thân mến,<span class="nm">Phạm Minh<span>&amp;</span>Cao Khôi</span></div>
     <img class="cluster" src="assets/img/flowers/f14-cluster.png" alt="">
   </section>
 
@@ -304,7 +325,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
       <a class="map" href="https://maps.app.goo.gl/Cy53LEFq5CdJeK7PA" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Chỉ đường</a>
     </div>
     <div class="ev">
-      <div class="k">LỄ THÀNH HÔN<small>được tổ chức vào lúc</small></div>
+      <div class="k">TIỆC MỪNG LỄ THÀNH HÔN<small>được tổ chức vào lúc</small></div>
       <div class="when"><div class="side">Chủ Nhật<b>11:30</b></div><div class="day">03</div><div class="side">Tháng 01<b>2027</b></div></div>
       <div class="place"><b>Nhà Văn hoá đa năng phường Tân Dân</b><span>TDP Trung Thịnh, phường Tân Dân, Thanh Hoá</span></div>
       <a class="map" href="https://maps.app.goo.gl/b3C8KjfsARro9sh67" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Chỉ đường</a>
@@ -357,6 +378,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
           <div class="chips col pick">
             <label class="chip"><input type="radio" name="pickup" value="Số 6 Quang Trung, Cửa Nam"><span><b>Điểm 1 · Số 6 Quang Trung</b><small>Cửa Nam</small></span></label>
             <label class="chip"><input type="radio" name="pickup" value="Số 103 Võ Chí Công"><span><b>Điểm 2 · Số 103 Võ Chí Công</b></span></label>
+            <label class="chip"><input type="radio" name="pickup" value="Tự đi xe cá nhân"><span><b>Tự đi xe cá nhân</b></span></label>
           </div>
           <div class="err">Bạn chọn giúp Em một điểm đón nhé</div>
         </div>
@@ -394,8 +416,43 @@ textarea.in{resize:none;height:90px;line-height:1.5}
   <!-- 7. HỘP MỪNG CƯỚI -->
   <section id="gift" class="reveal">
     <div class="sec-t">
-      <div class="pair"><img src="assets/img/flowers/f14-one.png" alt=""><h2 class="s" style="margin:0">Hộp mừng cưới</h2><img class="mir" src="assets/img/flowers/f14-two.png" alt=""></div>
+      <div class="pair"><img src="assets/img/flowers/f14-one.png" alt=""><h2 class="s" style="margin:0">Hộp quà cưới</h2><img class="mir" src="assets/img/flowers/f14-two.png" alt=""></div>
     </div>
+    <div class="gbox" id="gbox" role="button" tabindex="0" aria-label="Chạm để mở hộp quà">
+      <svg viewBox="0 0 200 196" aria-hidden="true">
+        <ellipse cx="100" cy="186" rx="62" ry="6" fill="rgba(74,63,58,.10)"/>
+        <g class="spk"><path d="M24 44l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#E8C98F"/><path d="M178 70l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#E8A1A0"/><path d="M168 22l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" fill="#E8C98F"/><path d="M30 110l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#F4C7C3"/></g>
+        <g class="gb-body">
+          <rect x="35" y="90" width="130" height="88" rx="12" fill="#F8D9D6"/>
+          <rect x="35" y="150" width="130" height="28" rx="12" fill="#F4C7C3"/>
+          <rect x="35" y="90" width="130" height="10" fill="#EDB3B0" opacity=".55"/>
+          <g fill="#fff" opacity=".7"><circle cx="50" cy="112" r="3"/><circle cx="152" cy="108" r="2.5"/><circle cx="148" cy="160" r="3"/><circle cx="54" cy="164" r="2.5"/></g>
+          <circle cx="82" cy="126" r="5" fill="#4A3F3A"/><circle cx="118" cy="126" r="5" fill="#4A3F3A"/>
+          <circle cx="83.6" cy="124.4" r="1.6" fill="#fff"/><circle cx="119.6" cy="124.4" r="1.6" fill="#fff"/>
+          <ellipse cx="70" cy="139" rx="9" ry="5" fill="#E8A1A0" opacity=".75"/><ellipse cx="130" cy="139" rx="9" ry="5" fill="#E8A1A0" opacity=".75"/>
+          <path d="M93 136q7 8 14 0" stroke="#4A3F3A" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        </g>
+        <g class="gb-lid">
+          <rect x="27" y="64" width="146" height="30" rx="10" fill="#E8A1A0"/>
+          <rect x="27" y="64" width="146" height="9" rx="6" fill="#F0B7B4"/>
+          <rect x="95" y="64" width="10" height="30" fill="#C9767A"/>
+          <g transform="translate(100 64) scale(1.4) translate(-100 -64)">
+          <path d="M98 66c-3 8-7 15-12 21l6-1 2 6c4-8 7-16 7-25z" fill="#C9767A"/>
+          <path d="M102 66c3 8 7 15 12 21l-6-1-2 6c-4-8-7-16-7-25z" fill="#B35F66"/>
+          </g>
+          <g transform="translate(100 64) scale(2.7) translate(-100 -64)">
+          <path d="M100 63C93 51 80 47 77 53c-3 7 9 13 23 10z" fill="#C9767A"/>
+          <path d="M100 63c7-12 20-16 23-10 3 7-9 13-23 10z" fill="#C9767A"/>
+          <path d="M98 61c-6-6-12-8-15-7" stroke="#B35F66" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <path d="M102 61c6-6 12-8 15-7" stroke="#B35F66" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <rect x="95.5" y="57.5" width="9" height="10" rx="4" fill="#B35F66"/>
+          <circle cx="98.5" cy="60.5" r="1.6" fill="#fff" opacity=".55"/>
+          </g>
+        </g>
+      </svg>
+      <div class="gb-hint">Chạm vào hộp quà để mở nhé</div>
+    </div>
+    <div class="gift-in" id="gift-in">
     <div class="tabs" role="tablist">
       <button class="on" data-t="g-cr" role="tab">Chú rể</button>
       <button data-t="g-cd" role="tab">Cô dâu</button>
@@ -414,6 +471,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
       <div class="acc"><div><small>Ngân hàng Techcombank</small><b>4868 1652 98</b></div><button class="copy" data-copy="4868165298" data-msg="Đã sao chép số tài khoản"><svg><use href="#i-copy"/></svg><span>Sao chép</span></button></div>
       <a class="save" href="assets/img/qr/co-dau.jpg" download="QR-Cao-Thi-Khoi.jpg">Lưu ảnh QR về máy</a>
     </div>
+    </div>
     <img class="cluster" src="assets/img/flowers/f14-cluster.png" alt="">
   </section>
 
@@ -429,7 +487,7 @@ textarea.in{resize:none;height:90px;line-height:1.5}
       <button class="pn copy-pn" data-copy="0329619933"><span class="ic"><svg width="18" height="18"><use href="#i-tel"/></svg></span><span class="tx"><small>Cô dâu · Khôi</small><b>0329 619 933</b></span><span class="st"><svg><use href="#i-copy"/></svg><span>Chạm để chép</span></span></button>
       <button class="pn copy-pn" data-copy="0967240865"><span class="ic"><svg width="18" height="18"><use href="#i-tel"/></svg></span><span class="tx"><small>Chú rể · Minh</small><b>0967 240 865</b></span><span class="st"><svg><use href="#i-copy"/></svg><span>Chạm để chép</span></span></button>
     </div>
-    <div class="sign">Cảm ơn và Trân trọng!<span class="nm">Cao Khôi<span>&amp;</span>Phạm Minh</span></div>
+    <div class="sign">Cảm ơn và Trân trọng!<span class="nm">Phạm Minh<span>&amp;</span>Cao Khôi</span></div>
     <img class="cluster" src="assets/img/flowers/f14-cluster.png" alt="" style="width:130px">
   </section>
 </main>
@@ -573,6 +631,20 @@ function swipe(el,go,onTap){var x0=null,y0;
   document.querySelectorAll('.copy-pn').forEach(function(b){b.onclick=function(){copy(b.dataset.copy,function(){
     var s=b.querySelector('.st span'); b.classList.add('ok'); s.textContent='Đã chép'; toast('Đã sao chép số '+b.querySelector('b').textContent);
     setTimeout(function(){b.classList.remove('ok');s.textContent='Chạm để chép'},1800)})}});
+  (function(){
+    var gb=document.getElementById('gbox'),gi=document.getElementById('gift-in');
+    function open(){
+      if(gb.classList.contains('open'))return;
+      gb.classList.add('open');
+      var cols=['#C9767A','#E8A1A0','#E8C98F','#F4C7C3'];
+      for(var i=0;i<14;i++){var h=document.createElement('span'),a=Math.PI*2*i/14+Math.random()*.4,r=70+Math.random()*50;
+        h.className='gb-heart';h.textContent=i%3?'❤':'✦';h.style.color=cols[i%4];h.style.fontSize=(12+Math.random()*10)+'px';
+        h.style.setProperty('--dx',Math.cos(a)*r+'px');h.style.setProperty('--dy',Math.sin(a)*r-20+'px');gb.appendChild(h)}
+      setTimeout(function(){gb.classList.add('gone');gi.classList.add('on')},850);
+    }
+    gb.addEventListener('click',open);
+    gb.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+  })();
   document.querySelectorAll('#gift .tabs button').forEach(function(b){b.onclick=function(){
     document.querySelectorAll('#gift .tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
     document.querySelectorAll('#gift .gcard').forEach(function(c){c.hidden=c.id!==b.dataset.t})}});
@@ -607,7 +679,8 @@ function swipe(el,go,onTap){var x0=null,y0;
       var msg=document.getElementById('done-msg'); msg.textContent='';
       function t(x){msg.appendChild(document.createTextNode(x))}
       function b(x){var e=document.createElement('b');e.textContent=x;msg.appendChild(e)}
-      if(yes){t('Em đã nhận được xác nhận của ');b(data.name);t('. Xe sẽ đón lúc 7:00 sáng 03/01/2027 tại ');b(data.pickup);t('. Hẹn gặp Anh/Chị/Bạn/Em trong ngày vui của Vợ Chồng em nhé ạ!')}
+      if(yes&&data.pickup==='Tự đi xe cá nhân'){t('Em đã nhận được xác nhận của ');b(data.name);t('. Hẹn gặp Anh/Chị/Bạn/Em lúc 11:30 Chủ nhật 03/01/2027 tại ');b('Nhà Văn hoá đa năng phường Tân Dân');t(' trong ngày vui của Vợ Chồng em nhé ạ!')}
+      else if(yes){t('Em đã nhận được xác nhận của ');b(data.name);t('. Xe sẽ đón lúc 7:00 sáng 03/01/2027 tại ');b(data.pickup);t('. Hẹn gặp Anh/Chị/Bạn/Em trong ngày vui của Vợ Chồng em nhé ạ!')}
       else{t('Tiếc quá vì ');b(data.name);t(' không đến được. Cảm ơn rất nhiều vì lời chúc và tình cảm dành cho Vợ Chồng em!')}
       sec.classList.add('sent'); sec.scrollIntoView({behavior:'smooth'});
     }
